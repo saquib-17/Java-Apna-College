@@ -1,0 +1,140 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "FullLoginPage",
+            "request": "launch",
+            "mainClass": "FullLoginPage",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "JavaWebPageStyleUI",
+            "request": "launch",
+            "mainClass": "JavaWebPageStyleUI",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "StudentDashboard",
+            "request": "launch",
+            "mainClass": "StudentDashboard",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "FrontendPage",
+            "request": "launch",
+            "mainClass": "FrontendPage",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "SimpleLoginForm",
+            "request": "launch",
+            "mainClass": "SimpleLoginForm",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "LoginForm",
+            "request": "launch",
+            "mainClass": "LoginForm",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "recursion",
+            "request": "launch",
+            "mainClass": "recursion",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "Sort",
+            "request": "launch",
+            "mainClass": "Sort",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "bubbleSort",
+            "request": "launch",
+            "mainClass": "bubbleSort",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "bitManipluate",
+            "request": "launch",
+            "mainClass": "bitManipluate",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "even",
+            "request": "launch",
+            "mainClass": "even",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "operator",
+            "request": "launch",
+            "mainClass": "operator",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "Strings",
+            "request": "launch",
+            "mainClass": "Strings",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "StringsBuilder",
+            "request": "launch",
+            "mainClass": "StringsBuilder",
+            "projectName": "java Apna college_57eaa19e"
+        },
+        {
+            "type": "java",
+            "name": "Strings",
+            "request": "launch",
+            "mainClass": "Strings",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "twoarry",
+            "request": "launch",
+            "mainClass": "twoarry",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "array",
+            "request": "launch",
+            "mainClass": "array",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": "functions",
+            "request": "launch",
+            "mainClass": "functions",
+            "projectName": "java_72e8cc1b"
+        },
+        {
+            "type": "java",
+            "name": " Launch Current File",
+            "request": "launch",
+            "mainClass": "${fiile}"
+        }
+    ]
+}
